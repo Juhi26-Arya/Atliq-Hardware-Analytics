@@ -1,2 +1,3 @@
 # Atliq-Hardware-Analytics
 Data analytics project analyzing sales, profit, and customer trends for AtliQ Hardware using SQL and Python.
+This project focuses on analyzing the business performance of AtliQ Hardware using data analytics and visualization techniques. The dashboard provides insights into key metrics such as revenue, profit, sales trends, and customer behavior across different regions and time periods. By leveraging Power BI, SQL, and Excel, the project helps identify growth opportunities, top-performing products, and areas needing improvement, enabling data-driven decision-making for business stakeholders.
